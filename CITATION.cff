@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these results, please cite them as below."
+title: "Mosaic benchmarks: AI agents on real business deliverables"
+abstract: "Headline results from Mosaic, Motif Platforms' benchmark of AI agents producing real Office deliverables. First wave: 55 unattended PowerPoint runs across three Claude models on 11 tasks, each deck checked by script, rendered by PowerPoint and scored blind against a 100-point rubric."
+type: dataset
+authors:
+  - family-names: Saran
+    given-names: Daljeet
+    affiliation: Motif Platforms
+version: "2026.10"
+date-released: 2026-11-14
+license: CC-BY-4.0
+repository-code: "https://github.com/motifplatforms/mosaic-benchmarks"
+url: "https://www.motifplatforms.com/insights"
+keywords:
+  - benchmark
+  - ai-agents
+  - llm-evaluation
+  - knowledge-work
+  - powerpoint
+  - think-cell
